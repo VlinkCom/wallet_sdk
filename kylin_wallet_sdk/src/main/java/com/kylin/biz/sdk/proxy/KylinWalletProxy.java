@@ -11,6 +11,8 @@ public interface KylinWalletProxy {
 
     CommonResponse<?> withdrawSucCallback(String urlPre, WithdrawSucParam dto);
 
+    CommonResponse<?> otcWithdrawSucCallback(String urlPre, WithdrawSucParam dto);
+
     CommonResponse<?> withdrawTransferOutCallback(String urlPre, WithdrawTransferOutParam dto);
 
     CommonResponse<?> withdrawTransferOutBatchCallback(String urlPre, WithdrawTransferOutBatchParam dto);
